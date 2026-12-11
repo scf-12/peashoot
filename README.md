@@ -25,7 +25,8 @@ React Native + Expo + TypeScript, con SQLite local (expo-sqlite + Drizzle). Sinc
 ├── .specify/
 │   ├── memory/
 │   │   ├── constitution.md   # Principios invariantes del proyecto
-│   │   └── roadmap.md        # Hitos M0..M5, features y estado
+│   │   ├── roadmap.md        # Hitos M0..M5, features y estado actual
+│   │   └── roadmap-decisions.md  # Por qué cambió el roadmap
 │   ├── templates/            # Plantillas de Spec Kit (spec, plan, tasks…)
 │   ├── scripts/              # Scripts de Spec Kit
 │   └── workflows/

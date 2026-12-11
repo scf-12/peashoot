@@ -10,7 +10,8 @@ App móvil local-first para gestionar los quehaceres del hogar, la alimentación
 | `product/` | La especificación canónica entre features: catálogo, recurrencia, modelo de datos, módulos | Una feature cambia el comportamiento global (se actualiza en el mismo PR) | Detalle de una sola feature (eso va en `specs/NNN-*/`) |
 | `adr/` | Decisiones de arquitectura, una por archivo, inmutables | Nunca se edita una aceptada; se crea otra que la reemplaza | Roadmap o alcance |
 | `process/` | Cómo se trabaja: Spec Kit, insumo de la constitución | Cambia el proceso | Producto |
-| `../.specify/memory/roadmap.md` | Hitos, sus features y su estado | Al abrir o cerrar features e hitos | Principios |
+| `../.specify/memory/roadmap.md` | Estado actual de hitos y features | Al abrir o cerrar features e hitos | Historia, justificaciones, principios |
+| `../.specify/memory/roadmap-decisions.md` | Por qué cambió el roadmap, la más reciente arriba | Al cambiar alcance, orden o hitos | Estado actual |
 | `../.specify/memory/constitution.md` | Solo invariantes (se enmienda con `/speckit-constitution` + ADR) | Rara vez, con ADR | Roadmap, alcance, fechas |
 | `../specs/NNN-nombre/` | Una feature: `spec.md`, `plan.md`, `data-model.md` (solo el delta), `tasks.md` | Durante la feature | El esquema completo |
 
