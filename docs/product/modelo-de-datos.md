@@ -77,7 +77,7 @@ CREATE TABLE reading (
   metric TEXT NOT NULL, value REAL NOT NULL, taken_at TEXT NOT NULL
 );
 
--- Módulo de alimentación (M3)
+-- Módulo de alimentación (M2)
 CREATE TABLE inventory_item (
   id TEXT PRIMARY KEY, name TEXT NOT NULL, unit TEXT NOT NULL,
   storage TEXT,                  -- 'congelador' | 'nevera' | 'despensa'
@@ -90,7 +90,7 @@ CREATE TABLE meal_slot (
   item_id TEXT NOT NULL REFERENCES inventory_item(id), qty REAL NOT NULL
 );
 
--- Módulo de pagos (M2)
+-- Módulo de pagos (M3)
 CREATE TABLE bill (
   id TEXT PRIMARY KEY, payee TEXT NOT NULL, space_id TEXT REFERENCES space(id),
   method TEXT NOT NULL,          -- 'manual_pse' | 'transfer' | 'auto_debit' | 'auto_card'
