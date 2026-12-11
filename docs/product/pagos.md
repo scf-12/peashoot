@@ -1,6 +1,6 @@
 # Pagos e inmuebles
 
-Cada obligación es un `bill` con una acción: **Pagar** (manual), **Verificar** (débito automático que conviene revisar) o **Ninguna** (solo informativa). Módulo de M2. La lista de las 15 obligaciones está en el [catálogo](catalogo-quehaceres.md#pagos).
+Cada obligación es un `bill` con una acción: **Pagar** (manual), **Verificar** (débito automático que conviene revisar) o **Ninguna** (solo informativa). Módulo de M3. La lista de las 15 obligaciones está en el [catálogo](catalogo-quehaceres.md#pagos).
 
 ## Reglas
 

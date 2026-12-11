@@ -20,5 +20,5 @@ Cinco niveles: constitución (invariantes) → `docs/product/` (especificación 
 ## Consecuencias
 
 - Spec Kit fijado en v1.5.0 (`.specify/init-options.json`); se actualiza con un PR propio.
-- Extensión `speckit-roadmap` fijada por versión (v0.1.1); si se abandona, el roadmap sigue siendo markdown plano.
+- El roadmap es markdown plano sin extensión: `roadmap.md` guarda solo el estado y `roadmap-decisions.md` el porqué de cada cambio. Se descartó `speckit-roadmap` porque mezcla ambos en un archivo.
 - Plugin oficial `code-review` solo para revisar PRs.

@@ -1,6 +1,6 @@
 # Alimentación e inventario
 
-Con porciones fijas (400 g de proteína, 3 huevos y 1 arepa al día), la app calcula el descongelado y la lista de mercado sin que el usuario registre casi nada. Módulo de M3; tablas `inventory_item` y `meal_slot` en [modelo-de-datos.md](modelo-de-datos.md).
+Con porciones fijas (400 g de proteína, 3 huevos y 1 arepa al día), la app calcula el descongelado y la lista de mercado sin que el usuario registre casi nada. Módulo de M2; tablas `inventory_item` y `meal_slot` en [modelo-de-datos.md](modelo-de-datos.md).
 
 ## Porciones estándar
 
